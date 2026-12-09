@@ -1,0 +1,8 @@
+{
+  "name": "Out on Parole",
+  "description": "Open-world 3D urban driving and crime action game rewritten for Android in Kotlin, Jetpack Compose, and OpenGL ES 3.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
